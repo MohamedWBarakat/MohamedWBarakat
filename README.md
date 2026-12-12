@@ -21,9 +21,10 @@ I like building projects where I can follow the whole process: check the data, w
 
 Each project includes setup instructions, reproducible commands and notes on its data and limitations. The [portfolio index](https://github.com/dw733/applied-data-science-portfolio) also links my regression validation, retail basket analysis and synthetic housing regression work.
 
-## Skills I'm building through these projects
+## Technical skills
 
-- **Software:** Python, SQL, Flask, REST APIs, SQLite, input validation and Docker.
+- **Programming languages:** Python, SQL, C++ and C#.
+- **Software:** Flask, REST APIs, SQLite, input validation and Docker.
 - **Data:** pandas, NumPy, Matplotlib, Power BI and reproducible reporting.
 - **AI and machine learning:** scikit-learn, TensorFlow/Keras, cross-validation, model evaluation and calibration.
 - **Development habits:** Git/GitHub, automated tests, GitHub Actions and documenting how to run and check a project.

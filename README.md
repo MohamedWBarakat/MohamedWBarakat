@@ -6,7 +6,7 @@ I'm interested in software development, data analysis and data science, applied 
 
 I like building projects where I can follow the whole process: check the data, write the application or model, test it, and explain what the results actually show.
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/) · [Resume (PDF)](resume/Mohamed_Barakat_Resume.pdf) · [All projects](https://github.com/dw733/applied-data-science-portfolio)
+[LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/) · [Resume (PDF)](resume/Resume_Mohamed_Barakat.pdf) · [All projects](https://github.com/dw733/applied-data-science-portfolio)
 
 ## Selected projects
 

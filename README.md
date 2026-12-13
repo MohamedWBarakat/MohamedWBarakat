@@ -23,7 +23,7 @@ Each project includes setup instructions, reproducible commands and notes on its
 
 ## Technical skills
 
-- **Programming languages:** Python, SQL, C++ and C#.
+- **Programming languages:** Python, SQL and C++.
 - **Software:** Flask, REST APIs, SQLite, input validation and Docker.
 - **Data:** pandas, NumPy, Matplotlib, Power BI and reproducible reporting.
 - **AI and machine learning:** scikit-learn, TensorFlow/Keras, cross-validation, model evaluation and calibration.
@@ -31,6 +31,6 @@ Each project includes setup instructions, reproducible commands and notes on its
 
 ## A bit about me
 
-I played three seasons of varsity soccer at St. Lawrence College and Durham College, which is why I built a shot tracker. I've also worked on construction crews and as a Non-Developmental Student at Ontario Power Generation, where I followed safety procedures and maintained maintenance and inspection records. That experience is part of why practical tools for tracking work and reporting data interest me.
+I played three seasons of varsity soccer at Durham College, which is why I built a shot tracker. I've also worked on construction crews and as a Non-Developmental Student at Ontario Power Generation, where I followed safety procedures and maintained maintenance and inspection records. That experience is part of why practical tools for tracking work and reporting data interest me.
 
 I'm interested in teams where I can build useful software, learn from feedback and take responsibility for my work. You can reach me on [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/).

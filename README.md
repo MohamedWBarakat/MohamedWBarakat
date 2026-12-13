@@ -12,12 +12,12 @@ I like building projects where I can follow the whole process: check the data, w
 
 | Project | What I worked on | Main tools |
 | --- | --- | --- |
-| [Maintenance Handover Tracker](https://github.com/dw733/maintenance-handover-tracker) | Work orders, versioned edits, audit history, validated imports and handover reports, using demonstration records. | Python, SQLite, SQL, unittest |
-| [Ontario Electricity Demand Forecasting](https://github.com/dw733/ontario-electricity-demand-forecasting) | Historical IESO demand analysis with chronological evaluation, baseline comparisons and data-quality checks. | pandas, scikit-learn, Matplotlib |
-| [Iris Classification API](https://github.com/dw733/iris-classification-api) | A REST API with strict inputs, saved model checks, automated tests and Docker packaging. | Flask, scikit-learn, Docker |
-| [MNIST Classification Evaluation](https://github.com/dw733/mnist-classification-evaluation) | Four neural-network configurations, separate selection/calibration/test sets, and error analysis under image changes. | TensorFlow, Keras, NumPy |
-| [Bike Sharing Demand Analysis](https://github.com/dw733/bike-sharing-demand-analysis) | Historical demand reporting, filters and time-ordered baselines, with Python reports and editable Power BI definitions. | pandas, Matplotlib, Power BI |
-| [Soccer Shot Tracker](https://github.com/dw733/soccer-shot-tracker) | Shot logging, CSV reports and session comparisons with sample counts and uncertainty intervals. | Python, CSV, Matplotlib |
+| [Handover: Every Unclear Record Leaves a Trace](https://github.com/dw733/maintenance-handover-tracker) | Work orders, versioned edits, audit history, validated imports and handover reports, using demonstration records. | Python, SQLite, SQL, unittest |
+| [Why the Check Comes Before the Forecast](https://github.com/dw733/ontario-electricity-demand-forecasting) | IESO demand analysis with a data release gate, chronological evaluation and baseline comparisons. | pandas, scikit-learn, Matplotlib |
+| [Iris API: Reject the Bad Input Before It Reaches the Model](https://github.com/dw733/iris-classification-api) | A REST API with strict input validation, versioned model artifacts and Docker packaging. | Flask, scikit-learn, Docker |
+| [Confidence Workbench: What the Model Does When It Doubts](https://github.com/dw733/mnist-classification-evaluation) | Equal-budget model comparisons, a confidence policy for human review and stress-case error analysis. | TensorFlow, Keras, NumPy |
+| [Choose the Day With the Evidence in View](https://github.com/dw733/bike-sharing-demand-analysis) | Daily demand reporting with observation counts behind every average, plus editable Power BI definitions. | pandas, Matplotlib, Power BI |
+| [Did the Practice Actually Help?](https://github.com/dw733/soccer-shot-tracker) | Session logging and matched practice comparisons with sample counts and uncertainty intervals. | Python, CSV, Matplotlib |
 
 Each project includes setup instructions, reproducible commands and notes on its data and limitations. The [portfolio index](https://github.com/dw733/applied-data-science-portfolio) also links my regression validation, retail basket analysis and synthetic housing regression work.
 

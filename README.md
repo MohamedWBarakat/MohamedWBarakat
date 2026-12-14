@@ -1,10 +1,10 @@
 # Mohamed Barakat
 
-I'm a third-year Honours Bachelor of Artificial Intelligence student at Durham College in Oshawa, Ontario. I'm looking for a **Summer 2027 student placement**.
+I'm a third-year Honours Bachelor of Artificial Intelligence student at Durham College in Oshawa, Ontario, seeking a **Summer 2027 student placement**. I'm keen to put what I'm learning into practice, contribute to a team and keep developing through real experience.
 
-I'm interested in software development, data analysis and data science, applied AI and machine learning, and business intelligence and reporting. I'm also open to related student roles in IT and application support, software testing and quality assurance (QA), data engineering or automation.
+I'm drawn to work that involves solving problems, making sense of data and improving how things get done. My interests include software development, data analysis and data science, applied AI and machine learning, and business intelligence and reporting. I'm also open to opportunities in IT and application support, software testing and QA, data engineering or automation.
 
-I like building projects where I can follow the whole process: check the data, write the application or model, test it, and explain what the results actually show.
+My projects give me a way to explore those interests: work through a question, check the data, build and test an approach, and explain what I learned. I care about understanding the decisions behind a result and being clear about its limits.
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/) · [Resume (PDF)](resume/Resume_Mohamed_Barakat.pdf) · [All projects](https://github.com/dw733/applied-data-science-portfolio)
 

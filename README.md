@@ -8,7 +8,7 @@ I like building projects where I can follow the whole process: check the data, w
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/) · [Resume (PDF)](resume/Resume_Mohamed_Barakat.pdf) · [All projects](https://github.com/dw733/applied-data-science-portfolio)
 
-These projects show work I’ve been involved in through coursework and assisted portfolio development. I’m continuing to review the code and strengthen my understanding while learning and applying the tools listed here.
+These projects show work I’ve been involved in through coursework and portfolio development supported by AI coding agents. I’m continuing to review the code and strengthen my understanding while learning and applying the tools listed here.
 
 ## Selected projects
 

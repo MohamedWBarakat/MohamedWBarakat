@@ -34,6 +34,6 @@ Each project includes setup instructions, reproducible commands and notes on its
 
 ## A bit about me
 
-I played three seasons of varsity soccer across St. Lawrence College and Durham College, which inspired the shot-tracker learning project. I've also worked on construction crews and as a Non-Developmental Student at Ontario Power Generation in Bath, Ontario, where I followed safety procedures and maintained maintenance and inspection records. That experience is part of why practical tools for tracking work and reporting data interest me.
+Soccer has been a big part of my life. I played three seasons of varsity soccer across St. Lawrence College and Durham College, and that experience inspired my shot-tracker project. I've also worked on construction crews and as a Non-Developmental Student at Ontario Power Generation in Bath, Ontario, where I followed safety procedures and maintained maintenance and inspection records. Those experiences taught me to value teamwork, pay attention to details and do my part.
 
-I'm interested in teams where I can build useful software, learn from feedback and take responsibility for my work. You can reach me on [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/).
+I enjoy figuring out how things work and finding ways to make them better, whether that means working with data, improving a process or building something useful. I'm looking for a team where I can contribute, ask questions and keep learning from the people around me. You can reach me on [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/).

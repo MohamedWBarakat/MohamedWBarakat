@@ -10,7 +10,7 @@ I like building projects where I can follow the whole process: check the data, w
 
 Coursework and group projects are identified separately, with their original contributor credits.
 
-AI assistance.
+I used AI assistance when I ran into problems or gaps in my knowledge.
 
 ## Selected projects
 

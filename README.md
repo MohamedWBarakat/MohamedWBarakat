@@ -10,8 +10,6 @@ My projects give me a way to explore those interests: work through a question, c
 
 Coursework and group projects are identified separately, with their original contributor credits.
 
-I used AI assistance when I ran into problems or gaps in my knowledge.
-
 ## Selected projects
 
 | Project | What I worked on | Main tools |
@@ -23,6 +21,10 @@ I used AI assistance when I ran into problems or gaps in my knowledge.
 More projects in the [portfolio index](https://github.com/dw733/applied-data-science-portfolio): MNIST confidence evaluation, bike-sharing reports, soccer practice tracking, regression validation, retail basket analysis and synthetic housing regression.
 
 Each project includes setup instructions, reproducible commands and notes on its data and limitations. The [portfolio index](https://github.com/dw733/applied-data-science-portfolio) also links my regression validation, retail basket analysis and synthetic housing regression work.
+
+### Independent portfolio work
+
+For my independent portfolio projects and later extensions, I used AI assistance when I ran into problems or gaps in my knowledge. This note applies only to those portfolio versions.
 
 ## Tools I’m learning and applying
 

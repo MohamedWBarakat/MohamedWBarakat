@@ -8,6 +8,8 @@ I like building projects where I can follow the whole process: check the data, w
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/) · [Resume (PDF)](resume/Resume_Mohamed_Barakat.pdf) · [All projects](https://github.com/dw733/applied-data-science-portfolio)
 
+These projects show work I’ve been involved in through coursework and assisted portfolio development. I’m continuing to review the code and strengthen my understanding while learning and applying the tools listed here.
+
 ## Selected projects
 
 | Project | What I worked on | Main tools |
@@ -20,7 +22,7 @@ More projects in the [portfolio index](https://github.com/dw733/applied-data-sci
 
 Each project includes setup instructions, reproducible commands and notes on its data and limitations. The [portfolio index](https://github.com/dw733/applied-data-science-portfolio) also links my regression validation, retail basket analysis and synthetic housing regression work.
 
-## Technical skills
+## Tools I’m learning and applying
 
 - **Programming languages:** Python, SQL and C++.
 - **Software:** Flask, REST APIs, SQLite, input validation and Docker.
@@ -30,6 +32,6 @@ Each project includes setup instructions, reproducible commands and notes on its
 
 ## A bit about me
 
-I played three seasons of varsity soccer across St. Lawrence College and Durham College, which is why I built a shot tracker. I've also worked on construction crews and as a Non-Developmental Student at Ontario Power Generation in Bath, Ontario, where I followed safety procedures and maintained maintenance and inspection records. That experience is part of why practical tools for tracking work and reporting data interest me.
+I played three seasons of varsity soccer across St. Lawrence College and Durham College, which inspired the shot-tracker learning project. I've also worked on construction crews and as a Non-Developmental Student at Ontario Power Generation in Bath, Ontario, where I followed safety procedures and maintained maintenance and inspection records. That experience is part of why practical tools for tracking work and reporting data interest me.
 
 I'm interested in teams where I can build useful software, learn from feedback and take responsibility for my work. You can reach me on [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/).

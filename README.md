@@ -22,10 +22,6 @@ More projects in the [portfolio index](https://github.com/dw733/applied-data-sci
 
 Each project includes setup instructions, reproducible commands and notes on its data and limitations. The [portfolio index](https://github.com/dw733/applied-data-science-portfolio) also links my regression validation, retail basket analysis and synthetic housing regression work.
 
-### Independent portfolio work
-
-For my independent portfolio projects and later extensions, I used AI assistance when I ran into problems or gaps in my knowledge. This note applies only to those portfolio versions.
-
 ## Tools I’m learning and applying
 
 - **Programming languages:** Python, SQL and C++.
@@ -39,3 +35,7 @@ For my independent portfolio projects and later extensions, I used AI assistance
 Soccer has been a big part of my life. I played three seasons of varsity soccer across St. Lawrence College and Durham College, and that experience inspired my shot-tracker project. I've also worked on construction crews and as a Non-Developmental Student at Ontario Power Generation in Bath, Ontario, where I followed safety procedures and maintained maintenance and inspection records. Those experiences taught me to value teamwork, pay attention to details and do my part.
 
 I love learning, especially when something that confused me finally starts to make sense. I enjoy asking questions, exploring new ideas and understanding why something works. That curiosity carries into my interest in data, technology and finding ways to improve everyday processes. I'm looking for a team where I can contribute, learn from the people around me and keep growing through hands-on experience. You can reach me on [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/).
+
+---
+
+Portfolio note: For my independent portfolio projects and later extensions, I used AI assistance when I ran into problems or gaps in my knowledge. This note applies only to those portfolio versions.

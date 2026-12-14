@@ -8,7 +8,9 @@ I like building projects where I can follow the whole process: check the data, w
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/) · [Resume (PDF)](resume/Resume_Mohamed_Barakat.pdf) · [All projects](https://github.com/dw733/applied-data-science-portfolio)
 
-My independent portfolio projects and later portfolio extensions were developed with support from AI coding agents. I’m continuing to review their code and strengthen my understanding while learning and applying the tools listed here. Coursework and group projects are identified separately, with their original contributor credits.
+Coursework and group projects are identified separately, with their original contributor credits.
+
+AI assistance.
 
 ## Selected projects
 

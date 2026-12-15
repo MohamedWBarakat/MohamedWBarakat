@@ -9,6 +9,7 @@ My projects give me a way to explore those interests: work through a question, c
 [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/) · [Resume (PDF)](resume/Resume_Mohamed_Barakat.pdf) · [All projects](https://github.com/dw733/applied-data-science-portfolio)
 
 I’m building my skills through personal projects, coursework and team collaborations.
+
 ## Selected projects
 
 | Project | What I worked on | Main tools |
@@ -19,7 +20,7 @@ I’m building my skills through personal projects, coursework and team collabor
 
 More projects in the [portfolio index](https://github.com/dw733/applied-data-science-portfolio): MNIST confidence evaluation, bike-sharing reports, soccer practice tracking, regression validation, retail basket analysis and synthetic housing regression.
 
-Each project includes setup instructions, reproducible commands and notes on its data and limitations. The [portfolio index](https://github.com/dw733/applied-data-science-portfolio) also links my regression validation, retail basket analysis and synthetic housing regression work.
+Each project explains how to run it, where the data came from and what its results can tell us.
 
 ## Tools I’m learning and applying
 
@@ -37,4 +38,4 @@ I love learning, especially when something that confused me finally starts to ma
 
 ---
 
-Portfolio note: For my independent portfolio projects and later extensions, I used AI assistance when I ran into problems or gaps in my knowledge. This note applies only to those portfolio versions.
+I used AI assistance when I got stuck while developing my personal projects and later extensions.

@@ -8,8 +8,7 @@ My projects give me a way to explore those interests: work through a question, c
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/) · [Resume (PDF)](resume/Resume_Mohamed_Barakat.pdf) · [All projects](https://github.com/dw733/applied-data-science-portfolio)
 
-Coursework and group projects are identified separately, with their original contributor credits.
-
+I’m building my skills through personal projects, coursework and team collaborations.
 ## Selected projects
 
 | Project | What I worked on | Main tools |

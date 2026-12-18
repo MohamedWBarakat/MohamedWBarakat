@@ -1,5 +1,7 @@
-MNIST Classification Evaluation | TensorFlow, Keras, NumPy
+# MNIST classification and review thresholds
 
-- Compared four networks using equal epochs and batch size, with separate selection, held-out threshold-calibration and test sets; the best model achieved 97.82% accuracy on the unmodified held-out MNIST test set.
-- Calibrated a routing threshold on the held-out calibration set: flagged predictions below [THRESHOLD VALUE] for a person before use; measured [AUTO-DECIDED SHARE]% test coverage and [AUTO-DECIDED ACCURACY]% accuracy among auto-decided cases at that cutoff.
-- Measured accuracy degradation under rotation, blur and reduced contrast on the held-out MNIST test set.
+- Compared four fully connected networks over 10 epochs each using separate training, selection, calibration and test sets. The selected network reached 97.82% accuracy on 10,000 clean test digits.
+- Set a 0.90 confidence cutoff on a separate calibration set. The model accepted 9,529 test digits, with 99.38% accuracy among those accepted. The remaining 471 were flagged for review.
+- Tested rotation, blur and low contrast. Rotation raised the error rate among accepted predictions from 0.619% to 1.294%.
+
+[Experiment and stress tests](https://github.com/dw733/mnist-classification-evaluation) · [Recorded results](https://github.com/dw733/mnist-classification-evaluation/blob/main/workbench_artifacts/evidence.json)

@@ -4,7 +4,7 @@ I’m a third-year Honours Bachelor of Artificial Intelligence student at Durham
 
 At Ontario Power Generation in Bath, I worked with maintenance and inspection records. That experience got me thinking about what the next shift needs to see when someone leaves a work order incomplete. My three seasons of varsity soccer at St. Lawrence and Durham gave me another question to work on. How can I tell if a drill is actually helping?
 
-[Résumé (PDF)](resume/Resume_Mohamed_Barakat.pdf) · [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/) · [Explore all nine projects](https://github.com/dw733/applied-data-science-portfolio)
+[**Try all nine projects in your browser**](https://dw733.github.io/applied-data-science-portfolio/) · [Résumé (PDF)](resume/Resume_Mohamed_Barakat.pdf) · [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/) · [Project repositories](https://github.com/dw733/applied-data-science-portfolio)
 
 ## Selected projects
 

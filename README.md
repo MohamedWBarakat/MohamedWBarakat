@@ -30,6 +30,6 @@ After three seasons of varsity soccer at St. Lawrence College and Durham College
 - [Bike-sharing analysis](https://github.com/dw733/bike-sharing-demand-analysis) · SQL, pandas and hourly rental patterns
 - [Handwritten digit recognition](https://github.com/dw733/mnist-classification-evaluation) · TensorFlow, model confidence and error analysis
 
-My team won first place for our presentation in Durham College’s Campus Navigation App Competition. We used Figma and usability testing to improve how students find classrooms and step-free routes. [See the team project](https://www.linkedin.com/feed/update/urn:li:activity:7537294536541097984/)
+My team won first place for our presentation in Durham College’s Campus Navigation App Competition. We used Figma and usability testing to improve how students find classrooms and step-free routes. [See the team project](https://www.linkedin.com/feed/update/urn:li:activity:7537598768356098049/)
 
 [All nine project repositories and demos](https://github.com/dw733/applied-data-science-portfolio)
